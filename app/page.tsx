@@ -551,10 +551,10 @@ export default function HomePage() {
                 <h3 className="text-lg font-semibold mb-4">Formas de Pago</h3>
                 <div className="space-y-2">
                   <p>
-                    <strong>Nequi:</strong> 300-123-4567
+                    <strong>Nequi:</strong> 318-6517626
                   </p>
                   <p>
-                    <strong>Cuenta Bancaria:</strong> Banco XYZ - 1234567890
+                    <strong>Cuenta Bancaria:</strong> Bancolombia, Cuenta de Ahorro nro: 743-090539-51
                   </p>
                 </div>
               </CardContent>
