@@ -21,9 +21,9 @@ export default function HomePage() {
     "Los juguetes se venden en el estado en que se encuentran. No se aceptan devoluciones. El pago debe realizarse antes de la entrega. La entrega se coordina directamente con el vendedor.",
   )
   const [contactInfo, setContactInfo] = useState({
-    fullName: "Isabella García",
-    phone: "+57 300 123 4567",
-    email: "isa@elrincondeisa.com",
+    fullName: "Cesar Eraso",
+    phone: "+57 3182097611",
+    email: "erasoc@gmail.com",
   })
 
   const [toys, setToys] = useState([])
